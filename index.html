@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Task Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <h1>🎓 Student Task Management System</h1>
+
+            <p>Manage your assignments, projects and daily study tasks easily.</p>
+
+        </header>
+
+        <!-- Dashboard -->
+
+        <section class="dashboard">
+
+            <div class="card">
+
+                <h3>Total Tasks</h3>
+
+                <h2 id="totalTasks">0</h2>
+
+            </div>
+
+            <div class="card completed">
+
+                <h3>Completed</h3>
+
+                <h2 id="completedTasks">0</h2>
+
+            </div>
+
+            <div class="card pending">
+
+                <h3>Pending</h3>
+
+                <h2 id="pendingTasks">0</h2>
+
+            </div>
+
+        </section>
+
+        <!-- Add Task -->
+
+        <section class="task-form">
+
+            <h2>Add New Task</h2>
+
+            <input
+                type="text"
+                id="taskName"
+                placeholder="Task Name">
+
+            <input
+                type="text"
+                id="subject"
+                placeholder="Subject">
+
+            <input
+                type="date"
+                id="deadline">
+
+            <select id="priority">
+
+                <option value="High">High</option>
+
+                <option value="Medium">Medium</option>
+
+                <option value="Low">Low</option>
+
+            </select>
+
+            <select id="category">
+
+                <option>Assignment</option>
+
+                <option>Project</option>
+
+                <option>Exam</option>
+
+                <option>Seminar</option>
+
+                <option>Personal Study</option>
+
+            </select>
+
+            <textarea
+                id="description"
+                rows="4"
+                placeholder="Task Description"></textarea>
+
+            <button id="addBtn">
+
+                ➕ Add Task
+
+            </button>
+
+        </section>
+
+        <!-- Search -->
+
+        <section class="search-box">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="🔍 Search Task">
+
+        </section>
+
+        <!-- Filter -->
+
+        <section class="filters">
+
+            <button class="filter-btn">All</button>
+
+            <button class="filter-btn">Pending</button>
+
+            <button class="filter-btn">Completed</button>
+
+        </section>
+
+        <!-- Progress -->
+
+        <section class="progress-section">
+
+            <h3>Task Progress</h3>
+
+            <progress
+                id="progressBar"
+                value="0"
+                max="100">
+            </progress>
+
+            <p id="progressText">0% Completed</p>
+
+        </section>
+
+        <!-- Task List -->
+
+        <section>
+
+            <h2>Your Tasks</h2>
+
+            <div id="taskList">
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
